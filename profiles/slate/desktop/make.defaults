@@ -1,0 +1,8 @@
+# Force Wayland, ban X11
+USE="wayland gles2 -X -xorg -gnome -kde"
+
+# Set default video cards (to cover most hardware)
+VIDEO_CARDS="intel i965 iris amdgpu radeonsi nouveau virgl"
+
+# System settings
+SYSTEMD_DEFAULT_TARGET="graphical.target"
